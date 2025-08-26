@@ -1,12 +1,10 @@
 'use client'
 import { DataTableHistory } from "@/app/ui/history-data-table";
-import TableResponse from "@/app/ui/table-response";
-import TableResponseSkeleton from "@/app/ui/table-respose-skeleton";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
-import { PlusCircleIcon, RefreshCw, TrashIcon } from "lucide-react";
-import { useState, useEffect } from "react";
+import { PlusCircleIcon, Trash2Icon } from "lucide-react";
+import { useEffect, useState } from "react";
 
 import { historyColumns } from "@/lib/columns";
 import { fetchHistoricalData } from "@/lib/data";
@@ -140,7 +138,7 @@ export default function Page() {
                             onClick={() => handleRemoveRow(idx)}
                             title="Remove this row"
                           >
-                            <TrashIcon className="size-5" />
+                            <Trash2Icon className="size-5" />
                           </span>
                         )}
                       </td>

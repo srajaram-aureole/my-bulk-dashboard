@@ -30,7 +30,7 @@ const data = {
       items: [
         {
           title: "Simple Validation",
-          url: "/income/validate",
+          url: "/dashboard/income/validate",
         },
         {
           title: "Bulk Validation",
