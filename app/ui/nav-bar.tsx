@@ -1,3 +1,4 @@
+'use client'
 import { useRef, useState } from "react";
 
 import { PopoverGroup } from "@headlessui/react";
@@ -132,7 +133,7 @@ const navigation = {
     },
   ],
   pages: [
-    { name: "Home", href: "/", icon: <HouseIcon size="18" /> },
+    { name: "Home", href: "/dashboard", icon: <HouseIcon size="18" /> },
     { name: "Doc", href: "#", icon: <File size="18" /> },
     { name: "Contact", href: "/#", icon: <Phone size="18" /> },
   ],

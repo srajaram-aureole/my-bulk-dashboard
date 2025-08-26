@@ -34,7 +34,7 @@ const data = {
         },
         {
           title: "Bulk Validation",
-          url: "/income/bulk",
+          url: "/dashboard/income/bulk",
         },
         {
           title: "Upload File",
